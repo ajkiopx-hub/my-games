@@ -34,5 +34,17 @@
     "image": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796494631291369600/cover_icon_0hy35s42.png",
     "url": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796494631291369600/com.etermax.airportsecuritydog.apk",
     "obb_url": ""
+  },
+  {
+    "title": "forfunlabs",
+    "version": "v210710133+0.436.37_2026.9.4.18.35.33.415",
+    "size": "858.2 MB",
+    "package": "",
+    "category": "🌟 ألعاب جيدة",
+    "desc_ar": "لعبة VR",
+    "desc_en": "VR Game",
+    "image": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796497552480735100/cover_icon_8hg1sinp.png",
+    "url": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796497552480735100/quest.eleven.forfunlabs.apk",
+    "obb_url": ""
   }
 ]
