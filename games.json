@@ -22,5 +22,17 @@
     "image": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796483025023957200/cover_icon_psu6adls.png",
     "url": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796483025023957200/com.StencilVR.StencilVR.apk",
     "obb_url": ""
+  },
+  {
+    "title": "irport Security Dog",
+    "version": "v6073022",
+    "size": "391.0 MB",
+    "package": "",
+    "category": "⚡ ألعاب خفيفة",
+    "desc_ar": "لعبة VR",
+    "desc_en": "VR Game",
+    "image": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796494631291369600/cover_icon_0hy35s42.png",
+    "url": "https://huggingface.co/datasets/wasem1v1/vr-games/resolve/main/1796494631291369600/com.etermax.airportsecuritydog.apk",
+    "obb_url": ""
   }
 ]
